@@ -1,8 +1,12 @@
 # Next Gen Viewer
 
-Setups Windows de Next Gen Viewer, un viewer pour Second Life. Aucune version n'est publiée pour le moment.
+Setups Windows de Next Gen Viewer, un viewer pour Second Life.
 
-Windows installers for Next Gen Viewer, a viewer for Second Life. No version has been released yet.
+**[Télécharger la dernière version](https://github.com/nextgenviewer/releases/releases/latest)** : prenez le fichier `NextGenViewer-Setup-….exe`. Version d'essai, pour Windows 64 bits. Le setup n'est pas signé : Windows peut afficher « éditeur inconnu ».
+
+Windows installers for Next Gen Viewer, a viewer for Second Life.
+
+**[Download the latest version](https://github.com/nextgenviewer/releases/releases/latest)**: take the `NextGenViewer-Setup-….exe` file. Test version, for 64-bit Windows. The installer is not signed: Windows may show "unknown publisher".
 
 - Site : https://nextgenviewer.pages.dev
 - Contact : nextgenviewer@outlook.com
